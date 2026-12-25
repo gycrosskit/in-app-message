@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "created_at": "2026-12-24T04:11:21Z",
+  "updated_at": "2026-12-24T04:12:57Z",
+  "files": {
+    ".gitattributes": {
+      "role": "index",
+      "sha256": "21fa16a2122e2b0360b47502c577428b645437e08e9e87ffba661f84853cb476",
+      "size": 291,
+      "normalized_sha256": "21fa16a2122e2b0360b47502c577428b645437e08e9e87ffba661f84853cb476"
+    },
+    ".gitignore": {
+      "role": "index",
+      "sha256": "96af4490ede57a9141d92b18862f22fce5fba68858b962b40d1e33baaf57165c",
+      "size": 277,
+      "normalized_sha256": "96af4490ede57a9141d92b18862f22fce5fba68858b962b40d1e33baaf57165c"
+    },
+    "AGENTS.md": {
+      "role": "index",
+      "sha256": "489d874d79df8ee2bc6040845579ecfced0758c9737c47afe11065f7674ee94e",
+      "size": 14625,
+      "normalized_sha256": "489d874d79df8ee2bc6040845579ecfced0758c9737c47afe11065f7674ee94e"
+    },
+    "CHANGELOG.md": {
+      "role": "index",
+      "sha256": "b7c597025b77b705d736892729b9a4e7a511eda9fa66cd734b2ce16708f6148e",
+      "size": 312,
+      "normalized_sha256": "b7c597025b77b705d736892729b9a4e7a511eda9fa66cd734b2ce16708f6148e"
+    },
+    "LICENSE": {
+      "role": "index",
+      "sha256": "c69e86da3fc2081768d5839c99bf63ee397a308f78e6f61cd2babc530a36f9cc",
+      "size": 11356,
+      "normalized_sha256": "c69e86da3fc2081768d5839c99bf63ee397a308f78e6f61cd2babc530a36f9cc"
+    },
+    "README.md": {
+      "role": "index",
+      "sha256": "2bdbe4fa42949f57da5190afe30dfaafb98f574237de3e3ce31ba4bf48d8c28d",
+      "size": 5480,
+      "normalized_sha256": "2bdbe4fa42949f57da5190afe30dfaafb98f574237de3e3ce31ba4bf48d8c28d"
+    },
+    "aoci.code.txt": {
+      "role": "index",
+      "sha256": "4bf4950739a258b18f13a5b22da8ce330394a57839d605310e8db18a7337ec3e",
+      "size": 8992,
+      "normalized_sha256": "4bf4950739a258b18f13a5b22da8ce330394a57839d605310e8db18a7337ec3e"
+    },
+    "aoci.meta.txt": {
+      "role": "index",
+      "sha256": "fbc304fa05182547e96f1f8404c7c30ad6c366bba9589523f1019c2c1da0427c",
+      "size": 1989,
+      "normalized_sha256": "fbc304fa05182547e96f1f8404c7c30ad6c366bba9589523f1019c2c1da0427c"
+    },
+    "aoci.txt": {
+      "role": "index",
+      "sha256": "3cbd7f18bad8337d99e31e345fea625964436f6fa14022e6ad1c3631239fd488",
+      "size": 303,
+      "normalized_sha256": "3cbd7f18bad8337d99e31e345fea625964436f6fa14022e6ad1c3631239fd488"
+    },
+    "build.gradle.kts": {
+      "role": "index",
+      "sha256": "d0f9088ecd96e5a17488fd9983a872a28134a9e02ecf13e4e6cbbf0ed47f1151",
+      "size": 905,
+      "normalized_sha256": "d0f9088ecd96e5a17488fd9983a872a28134a9e02ecf13e4e6cbbf0ed47f1151"
+    },
+    "docs/功能与平台差异.md": {
+      "role": "index",
+      "sha256": "aa5915b107a85c8e5970997e47748a5f16ebfe32c3b513315d51e4e128e40060",
+      "size": 1561,
+      "normalized_sha256": "aa5915b107a85c8e5970997e47748a5f16ebfe32c3b513315d51e4e128e40060"
+    },
+    "gradle.properties": {
+      "role": "index",
+      "sha256": "b829807b6121c698c715d698c4cb67d1d8a290ac0320a68b578898991fc330ea",
+      "size": 109,
+      "normalized_sha256": "b829807b6121c698c715d698c4cb67d1d8a290ac0320a68b578898991fc330ea"
+    },
+    "gradle/libs.versions.toml": {
+      "role": "index",
+      "sha256": "29fd15ca4d454fde9074f95f9682857b651fb4bab50f843e7bcf20785fe2048c",
+      "size": 785,
+      "normalized_sha256": "29fd15ca4d454fde9074f95f9682857b651fb4bab50f843e7bcf20785fe2048c"
+    },
+    "gradle/wrapper/gradle-wrapper.jar": {
+      "role": "index",
+      "sha256": "e996d452d2645e70c01c11143ca2d3742734a28da2bf61f25c82bdc288c9e637",
+      "size": 59203
+    },
+    "gradle/wrapper/gradle-wrapper.properties": {
+      "role": "index",
+      "sha256": "dcb542328654fb670759f0cbf4710c873c585bbb52896f0c836b7b3c69d472ac",
+      "size": 203,
+      "normalized_sha256": "dcb542328654fb670759f0cbf4710c873c585bbb52896f0c836b7b3c69d472ac"
+    },
+    "gradlew": {
+      "role": "index",
+      "sha256": "63135287117a1e6d12c84580f1f49c61d1ba02218ecd28660605e97f976e7d65",
+      "size": 5766,
+      "normalized_sha256": "63135287117a1e6d12c84580f1f49c61d1ba02218ecd28660605e97f976e7d65"
+    },
+    "gradlew.bat": {
+      "role": "index",
+      "sha256": "c46a27c79007746de5922b17abb6230d64ad8b1ba3ad1585ee5c6543c2a9b129",
+      "size": 2674,
+      "normalized_sha256": "c46a27c79007746de5922b17abb6230d64ad8b1ba3ad1585ee5c6543c2a9b129"
+    },
+    "in-app-message/build.gradle.kts": {
+      "role": "index",
+      "sha256": "ea9f0bea427a1cd083a9800a3b1c0d571052209a8fd6890a007c92a050c95f29",
+      "size": 1566,
+      "normalized_sha256": "ea9f0bea427a1cd083a9800a3b1c0d571052209a8fd6890a007c92a050c95f29"
+    },
+    "in-app-message/src/commonMain/kotlin/io/github/gycrosskit/inappmessage/InAppMessage.kt": {
+      "role": "index",
+      "sha256": "389326a60bdf332b8e7361e2c027cb7b609299acd313f6cadacd13484fb5f396",
+      "size": 1877,
+      "normalized_sha256": "389326a60bdf332b8e7361e2c027cb7b609299acd313f6cadacd13484fb5f396"
+    },
+    "in-app-message/src/commonMain/kotlin/io/github/gycrosskit/inappmessage/InAppMessageController.kt": {
+      "role": "index",
+      "sha256": "b52ec9178761d4d8d94e8933c3164c2eb12e3d5257e59627888e67ae6c8a39d2",
+      "size": 7080,
+      "normalized_sha256": "b52ec9178761d4d8d94e8933c3164c2eb12e3d5257e59627888e67ae6c8a39d2"
+    },
+    "in-app-message/src/commonMain/kotlin/io/github/gycrosskit/inappmessage/InAppMessageHost.kt": {
+      "role": "index",
+      "sha256": "dce205e8f57445c4e065556768cfbfa3fbc56e98b5ede86537670e8e73cbab29",
+      "size": 1158,
+      "normalized_sha256": "dce205e8f57445c4e065556768cfbfa3fbc56e98b5ede86537670e8e73cbab29"
+    },
+    "in-app-message/src/commonMain/kotlin/io/github/gycrosskit/inappmessage/MessageContent.kt": {
+      "role": "index",
+      "sha256": "abd276c115e43c4343c1fbb16a37709c1e5311f17c657d3756ba1560cdb1dfb9",
+      "size": 3436,
+      "normalized_sha256": "abd276c115e43c4343c1fbb16a37709c1e5311f17c657d3756ba1560cdb1dfb9"
+    },
+    "in-app-message/src/commonTest/kotlin/io/github/gycrosskit/inappmessage/InAppMessageTest.kt": {
+      "role": "index",
+      "sha256": "019d997862d32103e30a21541a4fa8aab9256823485d767118b72e7d0d695c24",
+      "size": 7967,
+      "normalized_sha256": "019d997862d32103e30a21541a4fa8aab9256823485d767118b72e7d0d695c24"
+    },
+    "jitpack.yml": {
+      "role": "index",
+      "sha256": "06ffcfb7bd3f6cad1862cc0e2bb2b03ec537f5834252c10aca10f4c3216af128",
+      "size": 88,
+      "normalized_sha256": "06ffcfb7bd3f6cad1862cc0e2bb2b03ec537f5834252c10aca10f4c3216af128"
+    },
+    "scripts/archive-prebuilt.sh": {
+      "role": "index",
+      "sha256": "7cfa48a600bdb0ab753d935fbf2951ee3c807d7af972930858c1b840004e3b64",
+      "size": 1275,
+      "normalized_sha256": "7cfa48a600bdb0ab753d935fbf2951ee3c807d7af972930858c1b840004e3b64"
+    },
+    "scripts/build.sh": {
+      "role": "index",
+      "sha256": "8385fca8a53faaf5dfaf9b917945f57d000fa0d82b100241236f37b944a1c965",
+      "size": 1529,
+      "normalized_sha256": "8385fca8a53faaf5dfaf9b917945f57d000fa0d82b100241236f37b944a1c965"
+    },
+    "scripts/check-maven.py": {
+      "role": "index",
+      "sha256": "b14800c5a8ee8c2c760e092cda967286eb33ed7a5cb88e4b8ed15229748de908",
+      "size": 8996,
+      "normalized_sha256": "b14800c5a8ee8c2c760e092cda967286eb33ed7a5cb88e4b8ed15229748de908"
+    },
+    "scripts/ci-java.security": {
+      "role": "index",
+      "sha256": "e78437f0e33197900a42cee41ee8728045b799df96e5d09ccb7ef9a4f45d3d85",
+      "size": 143,
+      "normalized_sha256": "e78437f0e33197900a42cee41ee8728045b799df96e5d09ccb7ef9a4f45d3d85"
+    },
+    "scripts/ci-repositories.gradle": {
+      "role": "index",
+      "sha256": "ef14e75fc251c0aef75aba72875a320f199b00b69e993ecfaf39e567d74569a4",
+      "size": 2178,
+      "normalized_sha256": "ef14e75fc251c0aef75aba72875a320f199b00b69e993ecfaf39e567d74569a4"
+    },
+    "scripts/jitpack-install-prebuilt.sh": {
+      "role": "index",
+      "sha256": "68d6af4d63edfb1e01eb61f49ed2ed4bb094978875a29238d29bf3ad1cc80315",
+      "size": 4709,
+      "normalized_sha256": "68d6af4d63edfb1e01eb61f49ed2ed4bb094978875a29238d29bf3ad1cc80315"
+    },
+    "scripts/jitpack-metadata.py": {
+      "role": "index",
+      "sha256": "89910108c6f05480d94c056bbf0d28117d9e8271e38542344845de5263c2e8a6",
+      "size": 3020,
+      "normalized_sha256": "89910108c6f05480d94c056bbf0d28117d9e8271e38542344845de5263c2e8a6"
+    },
+    "scripts/verify.sh": {
+      "role": "index",
+      "sha256": "07bee9853d07f830cc76a1cd51d04a534d39dff2b9c5eb9376780779969049e2",
+      "size": 1511,
+      "normalized_sha256": "07bee9853d07f830cc76a1cd51d04a534d39dff2b9c5eb9376780779969049e2"
+    },
+    "settings.gradle.kts": {
+      "role": "index",
+      "sha256": "6af6a8f0439f22844bc3d722bbd4d4fa0a9ae3e67679d51b89f15f7ac108c605",
+      "size": 1840,
+      "normalized_sha256": "6af6a8f0439f22844bc3d722bbd4d4fa0a9ae3e67679d51b89f15f7ac108c605"
+    },
+    "tests/test_jitpack_install.py": {
+      "role": "index",
+      "sha256": "88a223a162699fc0a9cf980be90ead2271336f6d6654242b2b5f86967c72016c",
+      "size": 6233,
+      "normalized_sha256": "88a223a162699fc0a9cf980be90ead2271336f6d6654242b2b5f86967c72016c"
+    },
+    "verification-consumer/build.gradle.kts": {
+      "role": "index",
+      "sha256": "6e83bbbb109eb57fb7c25f088492d107b703b5241c73f537f736e7cc84ebe8aa",
+      "size": 2916,
+      "normalized_sha256": "6e83bbbb109eb57fb7c25f088492d107b703b5241c73f537f736e7cc84ebe8aa"
+    },
+    "verification-consumer/gradle.properties": {
+      "role": "index",
+      "sha256": "a0005a5b933d361d750de730445de3651a8ed7fbe460c201bf840be96dfe5d8c",
+      "size": 118,
+      "normalized_sha256": "a0005a5b933d361d750de730445de3651a8ed7fbe460c201bf840be96dfe5d8c"
+    },
+    "verification-consumer/settings.gradle.kts": {
+      "role": "index",
+      "sha256": "6407cae24e5f20c8498e0e43bd2814ad5b0150887afaa602847336b517b30b75",
+      "size": 2004,
+      "normalized_sha256": "6407cae24e5f20c8498e0e43bd2814ad5b0150887afaa602847336b517b30b75"
+    },
+    "verification-consumer/src/androidMain/AndroidManifest.xml": {
+      "role": "index",
+      "sha256": "b6b5878399bf9f07848b75edad821f0c10cb97dee8661f230d247289eeacfbb0",
+      "size": 134,
+      "normalized_sha256": "b6b5878399bf9f07848b75edad821f0c10cb97dee8661f230d247289eeacfbb0"
+    },
+    "verification-consumer/src/commonMain/kotlin/Example.kt": {
+      "role": "index",
+      "sha256": "805af3e2c3382d56c3d95ac3b2566746508e0d83123138ea3276af44165f67eb",
+      "size": 1014,
+      "normalized_sha256": "805af3e2c3382d56c3d95ac3b2566746508e0d83123138ea3276af44165f67eb"
+    }
+  },
+  "managed_scope": {
+    "version": "managed-scope-baseline/v1",
+    "policy_identity": "44261ad6306d5987239a10d6b9b43936b36a5ee563a17722c94678e3278916e3",
+    "observe_change_policy": "review_required",
+    "budget_policy_identity": "15e9b37a6c57e9bf03c9df3d0d049eb5b9a7f5540f9d34960408114e2538a32d",
+    "budget_policy": {
+      "version": "cognition-budget-policy/v1",
+      "mode": "enforce",
+      "whole_index": {
+        "target_tokens": 200000,
+        "warning_tokens": 300000,
+        "max_tokens": 400000
+      },
+      "r": [
+        {
+          "min_c": 1,
+          "max_c": 4,
+          "target_tokens": 25,
+          "max_tokens": 50
+        },
+        {
+          "min_c": 5,
+          "max_c": 7,
+          "target_tokens": 45,
+          "max_tokens": 90
+        },
+        {
+          "min_c": 8,
+          "max_c": 8,
+          "target_tokens": 70,
+          "max_tokens": 140
+        },
+        {
+          "min_c": 9,
+          "max_c": 9,
+          "target_tokens": 90,
+          "max_tokens": 180
+        }
+      ],
+      "s": [
+        {
+          "min_c": 1,
+          "max_c": 4,
+          "target_tokens": 20,
+          "max_tokens": 40
+        },
+        {
+          "min_c": 5,
+          "max_c": 7,
+          "target_tokens": 40,
+          "max_tokens": 80
+        },
+        {
+          "min_c": 8,
+          "max_c": 8,
+          "target_tokens": 70,
+          "max_tokens": 140
+        },
+        {
+          "min_c": 9,
+          "max_c": 9,
+          "target_tokens": 100,
+          "max_tokens": 200
+        }
+      ]
+    },
+    "apply_authorization_mode": "auto"
+  }
+}
